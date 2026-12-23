@@ -109,7 +109,7 @@ body.legal-page .nav{background:transparent;backdrop-filter:none}
 .refs{margin:0;padding:0;display:grid;gap:12px;justify-items:start}
 .refs a{display:block;color:var(--muted);text-decoration:underline;transition:opacity .2s;margin-bottom:0}
 .refs a:hover{opacity:.78;color:#5FAE68}
-.refs-logo{display:block;width:min(100%,520px);max-width:520px;height:auto;margin:2px 0 0 18px;justify-self:start;transform:translateX(-8px)}
+.refs-logo-placeholder{display:block;width:min(100%,520px);max-width:520px;aspect-ratio:480 / 207.477;margin:2px 0 0 18px;justify-self:start;transform:translateX(-8px)}
 
 .muted-link{color:#171717;text-decoration:underline;text-decoration-color:currentColor;text-underline-offset:3px;transition:opacity .2s}
 .muted-link:hover{opacity:.78;color:#5FAE68}
@@ -162,7 +162,9 @@ body.legal-page .nav{background:transparent;backdrop-filter:none}
   .refs-contact-grid section#kontakt{margin:24px 0 0}
   .aside-image{top:0;justify-content:center;padding-top:0}
   .refs{justify-items:start}
-  .refs-logo{width:min(100%,480px);margin-left:-18px}
+  .about-left{gap:24px}
+  .about-left section#kontakt{margin-top:0}
+  .refs-logo-placeholder{display:none}
   .about-card,.refs-card,.image-box{padding:24px}
   .image-box{min-height:auto;gap:16px}
   .image-box img{min-height:220px}
